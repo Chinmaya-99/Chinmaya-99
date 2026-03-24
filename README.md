@@ -12,7 +12,4 @@
 
 ## 📚 Currently Learning
 - SQL
-- Data Visualization (Power BI)
-
-## 📫 Connect with me
-- LinkedIn: (add link)
+- Data Visualization (Power Bi)
