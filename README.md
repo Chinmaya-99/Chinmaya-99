@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Chinmaya 👋
 
-<!--
-**Chinmaya-99/Chinmaya-99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring Data Analyst  
+📊 Skilled in Python, Pandas, Machine Learning  
+🚀 Projects in Finance, Healthcare, and AI  
 
-Here are some ideas to get you started:
+## 🔥 Featured Projects
+- Loan Risk Analysis & Prediction
+- Movie Recommendation System
+- Clinical Decision System
+- Jarvis AI Assistant
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently Learning
+- SQL
+- Data Visualization (Power BI)
+
+## 📫 Connect with me
+- LinkedIn: (add link)
